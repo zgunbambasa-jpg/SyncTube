@@ -1,0 +1,184 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.synctube.debug"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:5:5-79
+12-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:5:22-76
+13    <!-- WebRTC потребує доступу до мережі -->
+14    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+14-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:7:5-79
+14-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:7:22-76
+15
+16    <permission
+16-->[androidx.core:core:1.13.1] C:\Users\marin\.gradle\caches\transforms-4\5f7afe74dd934def2f058f306729a32d\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+17        android:name="com.synctube.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.13.1] C:\Users\marin\.gradle\caches\transforms-4\5f7afe74dd934def2f058f306729a32d\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.13.1] C:\Users\marin\.gradle\caches\transforms-4\5f7afe74dd934def2f058f306729a32d\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.synctube.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.13.1] C:\Users\marin\.gradle\caches\transforms-4\5f7afe74dd934def2f058f306729a32d\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.13.1] C:\Users\marin\.gradle\caches\transforms-4\5f7afe74dd934def2f058f306729a32d\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:9:5-43:19
+23        android:name="com.synctube.SyncTubeApp"
+23-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:10:9-36
+24        android:allowBackup="true"
+24-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:11:9-35
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.13.1] C:\Users\marin\.gradle\caches\transforms-4\5f7afe74dd934def2f058f306729a32d\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:hardwareAccelerated="true"
+28-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:18:9-43
+29        android:icon="@mipmap/ic_launcher"
+29-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:12:9-43
+30        android:label="@string/app_name"
+30-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:13:9-41
+31        android:networkSecurityConfig="@xml/network_security_config"
+31-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:19:9-69
+32        android:roundIcon="@mipmap/ic_launcher_round"
+32-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:14:9-54
+33        android:supportsRtl="true"
+33-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:15:9-35
+34        android:testOnly="true"
+35        android:theme="@style/Theme.SyncTube"
+35-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:16:9-46
+36        android:usesCleartextTraffic="false" >
+36-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:17:9-45
+37        <activity
+37-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:21:9-31:20
+38            android:name="com.synctube.MainActivity"
+38-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:22:13-41
+39            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout"
+39-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:25:13-91
+40            android:exported="true"
+40-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:23:13-36
+41            android:screenOrientation="fullSensor"
+41-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:24:13-51
+42            android:windowSoftInputMode="adjustResize" >
+42-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:26:13-55
+43            <intent-filter>
+43-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:27:13-30:29
+44                <action android:name="android.intent.action.MAIN" />
+44-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:28:17-69
+44-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:28:25-66
+45
+46                <category android:name="android.intent.category.LAUNCHER" />
+46-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:29:17-77
+46-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:29:27-74
+47            </intent-filter>
+48        </activity>
+49
+50        <!-- Background playback service -->
+51        <service
+51-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:34:9-41:19
+52            android:name="com.synctube.core.player.PlaybackService"
+52-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:35:13-56
+53            android:exported="true"
+53-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:36:13-36
+54            android:foregroundServiceType="mediaPlayback" >
+54-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:37:13-58
+55            <intent-filter>
+55-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:38:13-40:29
+56                <action android:name="androidx.media3.session.MediaSessionService" />
+56-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:39:17-86
+56-->C:\SyncTube\SyncTube\app\src\main\AndroidManifest.xml:39:25-83
+57            </intent-filter>
+58        </service>
+59
+60        <activity
+60-->[androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\marin\.gradle\caches\transforms-4\615ee7489dbc2764fda895675e301777\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+61            android:name="androidx.compose.ui.tooling.PreviewActivity"
+61-->[androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\marin\.gradle\caches\transforms-4\615ee7489dbc2764fda895675e301777\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+62            android:exported="true" />
+62-->[androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\marin\.gradle\caches\transforms-4\615ee7489dbc2764fda895675e301777\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+63
+64        <provider
+64-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\marin\.gradle\caches\transforms-4\15eb113b7a1d1d71c8e24cd9da13a337\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:24:9-32:20
+65            android:name="androidx.startup.InitializationProvider"
+65-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\marin\.gradle\caches\transforms-4\15eb113b7a1d1d71c8e24cd9da13a337\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:25:13-67
+66            android:authorities="com.synctube.debug.androidx-startup"
+66-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\marin\.gradle\caches\transforms-4\15eb113b7a1d1d71c8e24cd9da13a337\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:26:13-68
+67            android:exported="false" >
+67-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\marin\.gradle\caches\transforms-4\15eb113b7a1d1d71c8e24cd9da13a337\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:27:13-37
+68            <meta-data
+68-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\marin\.gradle\caches\transforms-4\15eb113b7a1d1d71c8e24cd9da13a337\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+69-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\marin\.gradle\caches\transforms-4\15eb113b7a1d1d71c8e24cd9da13a337\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:30:17-78
+70                android:value="androidx.startup" />
+70-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\marin\.gradle\caches\transforms-4\15eb113b7a1d1d71c8e24cd9da13a337\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:31:17-49
+71            <meta-data
+71-->[androidx.emoji2:emoji2:1.3.0] C:\Users\marin\.gradle\caches\transforms-4\73d75aa900d1939de9b431642da500e6\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+72                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+72-->[androidx.emoji2:emoji2:1.3.0] C:\Users\marin\.gradle\caches\transforms-4\73d75aa900d1939de9b431642da500e6\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+73                android:value="androidx.startup" />
+73-->[androidx.emoji2:emoji2:1.3.0] C:\Users\marin\.gradle\caches\transforms-4\73d75aa900d1939de9b431642da500e6\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+74            <meta-data
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+75                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+76                android:value="androidx.startup" />
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+77        </provider>
+78
+79        <service
+79-->[androidx.room:room-runtime:2.6.1] C:\Users\marin\.gradle\caches\transforms-4\202b0fce8e068ec8b2061e60ec186f5e\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+80            android:name="androidx.room.MultiInstanceInvalidationService"
+80-->[androidx.room:room-runtime:2.6.1] C:\Users\marin\.gradle\caches\transforms-4\202b0fce8e068ec8b2061e60ec186f5e\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+81            android:directBootAware="true"
+81-->[androidx.room:room-runtime:2.6.1] C:\Users\marin\.gradle\caches\transforms-4\202b0fce8e068ec8b2061e60ec186f5e\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+82            android:exported="false" />
+82-->[androidx.room:room-runtime:2.6.1] C:\Users\marin\.gradle\caches\transforms-4\202b0fce8e068ec8b2061e60ec186f5e\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+83
+84        <receiver
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+85            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+86            android:directBootAware="false"
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+87            android:enabled="true"
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+88            android:exported="true"
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+89            android:permission="android.permission.DUMP" >
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+91                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+94                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+97                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+98            </intent-filter>
+99            <intent-filter>
+99-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+100                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\marin\.gradle\caches\transforms-4\324cfb5c0ae85becbfcc94aed7d67e04\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+101            </intent-filter>
+102        </receiver>
+103    </application>
+104
+105</manifest>
